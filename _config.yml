@@ -1,0 +1,18 @@
+title: Marcus Koen
+description: Notes on mathematics, computing, and reverse engineering
+markdown: kramdown
+
+# Every file in _posts is treated as layout: post automatically,
+# so you don't have to repeat it in each post's front matter.
+# A post can still override this by setting its own `layout:`.
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "default"
