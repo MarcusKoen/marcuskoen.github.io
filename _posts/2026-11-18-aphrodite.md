@@ -6,7 +6,28 @@ tags: [programming]
 ---
 
 # 1. Debug Flags
-test
+# isBeingDebugged()
+
+
+
+cherub.cpp
+```
+    while(!IsDebuggerPresent())
+    {
+
+        cout << "No debugger attached" << endl;
+
+        Sleep(2000);
+    }
+
+    if(IsDebuggerPresent())
+    {
+
+        cout << "Debugger attached" << endl;
+        return -1;
+    }
+```
+
 
 ```
 hello
